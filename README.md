@@ -5,7 +5,7 @@ I'm a Computer Science student from Universitas DIPA Makassar. I enjoy exploring
 - 🔭 Currently focusing on: C++, PHP, Node.js, React Native, Next.js, and DBMS
 - 🚀 Always open to learning new tech and solving complex technical problems
 - 📫 How to reach me: www.linkedin.com/in/dzulfikar-tadah-b52619426
-
+- 👤 My portofolio: https://dzulfikar-tadah.vercel.app
 ### 🌐 Connect with Me (Social Media)
 <p align="left">
   <a href="https://www.instagram.com/dzulfkar._?igsh=YTdpdHZsdnppNGlp" target="_blank">
